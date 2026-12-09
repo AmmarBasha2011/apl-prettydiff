@@ -1,20 +1,20 @@
 {
-  "name": "prettydiff",
-  "package": "prettydiff",
-  "version": "1.0.0",
-  "title": "مكتبة prettydiff — مكتبة prettydiff للغة APL للغة APL",
-  "description": "مكتبة prettydiff للغة APL. كلمات عربية للغة APL تلف حزمة prettydiff.",
-  "entry": "prettydiff_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "prettydiff"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "prettydiff"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-prettydiff"
+ "name": "prettydiff",
+ "package": "prettydiff",
+ "version": "1.0.0",
+ "title": "مكتبة prettydiff للغة APL",
+ "description": "مكتبة prettydiff للغة APL. كلمات عربية للغة APL تلف حزمة prettydiff.",
+ "entry": "prettydiff_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "prettydiff"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "prettydiff"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-prettydiff"
 }
